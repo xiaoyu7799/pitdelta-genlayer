@@ -4,23 +4,7 @@
     "rpc": "https://studio.genlayer.com/api",
     "sdk": "genlayer-js@2.2.0"
   },
-  "startedAt": "2026-12-13T01:52:15.857Z",
-  "operations": {},
-  "snapshots": {},
-  "funding": [
-    {
-      "address": "0xCC2A704A93a8D8dA1011d8116128894fDf91e111",
-      "method": "sim_fundAccount",
-      "requestedWei": "1000000000000000000",
-      "beforeWei": "0",
-      "afterWei": "1000000000000000000",
-      "result": "0x31b47201c3f194d4752678139d308d2e3a8548f728e09d64184a5532454cab18"
-    }
-  ],
-  "complete": false,
-  "actors": [
-    "0xCC2A704A93a8D8dA1011d8116128894fDf91e111"
-  ],
+  "complete": true,
   "deployment": {
     "hash": "0x98bda81ed86dbce04868afb3fdfcbadcb72fd820305f538465873b7c1fed6944",
     "receipt": {
