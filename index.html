@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PitDelta — The pit lane challenge</title>
+    <script type="module" crossorigin src="./assets/index-CJ9fXhV0.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D3obF_VK.css">
+  </head>
+  <body>
+    <header>
+      <b class="brand"><i></i> PITDELTA</b
+      ><span class="tele">● &nbsp; STUDIO / 61999</span
+      ><button id="wallet">Connect wallet</button>
+    </header>
+    <main>
+      <section class="track">
+        <div class="over">
+          <span>01 / PIT LANE CHALLENGE</span
+          ><button id="help">Rules ↗︎</button>
+        </div>
+        <h1>Own the lap<span>.</span></h1>
+        <p>Which car spent the least time in the pit lane?</p>
+        <div id="scene">
+          <div id="giant">04</div>
+          <div id="stripe"></div>
+          <div id="vehicle"></div>
+          <div id="ruler"></div>
+        </div>
+        <div class="scrub">
+          <button id="go" aria-label="Play replay">▶︎</button
+          ><input
+            id="time"
+            type="range"
+            min="0"
+            max="1000"
+            value="500"
+            aria-label="Scrub car preview"
+          /><output id="elapsed">PREVIEW</output>
+        </div>
+      </section>
+      <aside>
+        <div class="over">
+          <span>RACE CONTROL</span><span class="flag"></span>
+        </div>
+        <label for="round">Race / Lap</label
+        ><select id="round"></select>
+        <details>
+          <summary>Import another race</summary>
+          <form id="import">
+            <input
+              id="session"
+              type="number"
+              min="1"
+              max="99999"
+              aria-label="OpenF1 session key"
+              placeholder="Session key"
+              required
+            /><button>Import</button>
+          </form>
+        </details>
+        <div id="display">
+          <div class="over">
+            <label>Car number</label><span id="count"></span>
+          </div>
+          <div id="cars"></div>
+        </div>
+        <button id="submit" class="cta">Lock pick ↗︎</button>
+        <div id="status" role="status">Choose once per wallet per lap.</div>
+        <button hidden id="resume">Resume receipt ↻</button>
+      </aside>
+    </main>
+    <section class="timing">
+      <div class="over">
+        <h2>Timing sheet</h2>
+        <button id="demo">View verified run ↗︎</button>
+      </div>
+      <form id="find">
+        <input
+          id="ref"
+          placeholder="Wallet / session / lap"
+          aria-label="Claim key"
+          required
+        /><button>Load run →</button>
+      </form>
+      <div id="result">
+        Lock a pick and resolve it to reveal the full field.
+      </div>
+      <div id="board"></div>
+    </section>
+    <footer>
+      <a id="contract" target="_blank">GenLayer contract ↗︎</a
+      ><a href="https://openf1.org/" target="_blank">Timing by OpenF1 ↗︎</a
+      ><a href="https://github.com/xiaoyu7799/pitdelta-genlayer">Source ↗︎</a>
+    </footer>
+    <dialog id="rules">
+      <h2>How to play</h2>
+      <p>
+        Pick a car from a historical race lap. Lock it, then resolve. Validators
+        independently fetch every pit lane time on that lap. The shortest time
+        wins. The first successful winning resolution takes the title, including
+        on a timing tie. Anyone can resolve a locked pick.
+      </p>
+      <p>
+        Lane time includes the drive through the pits. The animation compares
+        relative time over a normalized distance, not vehicle telemetry. Records
+        are public. No prizes or wagers.
+      </p>
+      <button onclick="this.parentNode.close()">Got it</button>
+    </dialog>
+  </body>
+</html>
