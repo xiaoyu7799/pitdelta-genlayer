@@ -1,0 +1,380 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  --red: #fd421b;
+  background: #f5f4ed;
+  color: #161719;
+  margin: 0 auto;
+  width: min(1420px, 92%);
+  font:
+    600 16px "Manrope Variable",
+    sans-serif;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+button:hover,
+a:hover {
+  color: #db3817;
+}
+button:focus-visible {
+  outline: 3px solid #2584ff;
+}
+header,
+footer,
+.over,
+.scrub,
+form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+header {
+  height: 88px;
+  border-bottom: 2px solid;
+}
+.brand,
+h1,
+h2,
+.cta,
+#giant {
+  font:
+    italic 800 34px/0.9 "Barlow Condensed",
+    sans-serif;
+  text-transform: uppercase;
+}
+.brand i {
+  display: inline-block;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--red) 0 10px,
+    transparent 10px 14px
+  );
+  width: 39px;
+  height: 24px;
+  transform: skew(-24deg);
+  margin-right: 6px;
+}
+.tele,
+footer,
+.over,
+label,
+output,
+#count,
+#result {
+  font: 700 13px monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.tele {
+  margin-left: auto;
+  color: #525659;
+}
+#wallet,
+dialog button,
+form button {
+  background: #191b1b;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 32%;
+  border-bottom: 2px solid;
+}
+.track {
+  padding: 32px 4% 28px 0;
+  overflow: hidden;
+}
+.track .over span:before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 10px;
+  background: var(--red);
+  transform: skew(-20deg);
+  margin-right: 12px;
+}
+h1 {
+  font-size: min(10.4vw, 158px);
+  letter-spacing: -0.034em;
+  margin: 22px 0 12px;
+}
+h1 span {
+  color: var(--red);
+}
+p {
+  margin: 0;
+  line-height: 1.6;
+}
+#scene {
+  height: clamp(295px, 25vw, 390px);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+#giant {
+  position: absolute;
+  color: #dfded6;
+  right: 9%;
+  top: -10%;
+  font-size: clamp(300px, 30vw, 480px);
+  letter-spacing: -0.08em;
+  z-index: -2;
+}
+#stripe {
+  background: repeating-linear-gradient(
+    -65deg,
+    #ff4421 0 10px,
+    transparent 10px 14px
+  );
+  position: absolute;
+  inset: 59% 0 28%;
+  z-index: -1;
+  mask-image: linear-gradient(to right, black, transparent 72%);
+}
+#vehicle {
+  position: absolute;
+  bottom: 5%;
+  left: 4%;
+  width: 91%;
+  filter: drop-shadow(0 10px 5px #2b170c26);
+}
+#ruler {
+  position: absolute;
+  inset: auto 0 0;
+  height: 12px;
+  border-top: 2px solid;
+  background: repeating-linear-gradient(90deg, #777 0 1px, transparent 1px 2%);
+}
+.scrub {
+  margin-top: 14px;
+}
+.scrub button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #18191a;
+  color: white;
+}
+.scrub input {
+  flex: 1;
+  min-width: 10px;
+  accent-color: var(--red);
+}
+aside {
+  border-left: 1px solid;
+  padding: 35px 0 20px 8%;
+}
+.flag {
+  width: 54px;
+  height: 20px;
+  background: repeating-conic-gradient(black 0 25%, transparent 0 50%) 0/12px
+    12px;
+  transform: skew(-14deg);
+}
+aside > label {
+  display: block;
+  margin-top: 36px;
+}
+select {
+  width: 100%;
+  border-bottom: 1px solid;
+  padding: 12px 0;
+  font-weight: 800;
+  font-size: clamp(16px, 1.38vw, 22px);
+}
+#display {
+  margin: 28px 0 10px;
+}
+#cars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 7px;
+  margin-top: 14px;
+}
+#cars button {
+  font: italic 800 27px "Barlow Condensed";
+  border: 1px solid #b8bab6;
+  border-radius: 4px;
+  height: 50px;
+}
+#cars [aria-pressed="true"] {
+  background: #161719;
+  color: white;
+  border-color: #161719;
+  box-shadow: inset 0 -4px var(--red);
+}
+.cta {
+  width: 100%;
+  background: var(--red);
+  font-size: 26px;
+  padding: 20px;
+  color: #111;
+  border-radius: 4px;
+  margin: 16px 0;
+}
+.cta:hover,
+#wallet:hover {
+  background: #272b2b;
+  color: white;
+}
+.working .cta,
+.working #cars,
+.working select {
+  opacity: 0.5;
+  pointer-events: none;
+}
+#status {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.timing {
+  padding: 26px 0;
+}
+h2 {
+  margin: 0;
+}
+.timing form {
+  margin: 20px 0;
+  justify-content: start;
+}
+.timing input {
+  border-bottom: 1px solid #999;
+  padding: 11px 0;
+  width: min(550px, 65%);
+  font: 14px monospace;
+  min-width: 0;
+}
+#board div {
+  display: grid;
+  grid-template-columns: 52px 1fr 100px;
+  align-items: center;
+  gap: 18px;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+#board span {
+  background: #e7e5dd;
+}
+#board i {
+  display: block;
+  height: 10px;
+  background: #262726;
+  transform: skew(-20deg);
+}
+#board .chosen i {
+  background: var(--red);
+}
+.chosen {
+  color: #c63209;
+}
+footer {
+  padding: 24px 0;
+  border-top: 1px solid;
+  flex-wrap: wrap;
+}
+a {
+  color: inherit;
+}
+dialog {
+  background: #f5f4ed;
+  max-width: min(90%, 480px);
+  border: 1px solid;
+  padding: 30px;
+}
+dialog > * {
+  margin: 10px 0;
+}
+dialog::backdrop {
+  background: #10121599;
+}
+#dismiss {
+  float: right;
+}
+@media (max-width: 850px) {
+  main {
+    display: block;
+  }
+  aside {
+    padding: 20px 0;
+    border: none;
+    border-top: 1px solid;
+  }
+  .track {
+    padding: 20px 0;
+  }
+  h1 {
+    font-size: 16vw;
+  }
+  #scene {
+    height: 41vw;
+  }
+  #giant {
+    font-size: 47vw;
+  }
+  .tele {
+    display: none;
+  }
+  header {
+    height: 70px;
+  }
+  .brand {
+    font-size: 25px;
+  }
+  .brand i {
+    height: 17px;
+    width: 25px;
+  }
+  #wallet,
+  form button {
+    padding: 12px;
+    font-size: 12px;
+  }
+  #cars {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  aside > label {
+    margin-top: 22px;
+  }
+  .over,
+  footer {
+    font-size: 11px;
+  }
+  h2 {
+    font-size: 27px;
+  }
+  p {
+    font-size: 14px;
+  }
+}
+details {
+  font-size: 13px;
+  margin-top: 12px;
+  color: #504f4a;
+}
+summary {
+  cursor: pointer;
+}
+details input {
+  width: 55%;
+  border-bottom: 1px solid;
+}
+details form {
+  margin: 12px 0;
+}
+.working #round,
+.working #display,
+.working details {
+  pointer-events: none;
+}

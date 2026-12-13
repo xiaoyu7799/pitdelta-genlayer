@@ -1,0 +1,34 @@
+{
+  "address": "0x109b5eac27f205BCbFC2A4077b33953C15aBD133",
+  "chainId": 61999,
+  "localSource": "contracts/pitdelta.py",
+  "deploymentTransaction": "0x6e8b10922db7c530795daf84ec2e39de5334faad8775b30170c67712cb8ed1cd",
+  "deployedSourceSha256": "fb3f56992c167b441a3453cbc286cb166e564463aeb9c59cef2bbd1118d6cbb3",
+  "localSourceSha256": "fb3f56992c167b441a3453cbc286cb166e564463aeb9c59cef2bbd1118d6cbb3",
+  "sourceMatches": true,
+  "sdkDeclaration": "# { \"Depends\": \"py-genlayer:1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6\" }",
+  "command": "genvm-lint check <byte-for-byte deployed source> --json",
+  "tool": "genvm-lint, version 0.11.0",
+  "exitCode": 0,
+  "output": {
+    "ok": true,
+    "lint": {
+      "ok": true,
+      "passed": 3
+    },
+    "validate": {
+      "ok": true,
+      "contract": "PitDelta",
+      "methods": 4,
+      "view_methods": 2,
+      "write_methods": 2,
+      "ctor_params": 0,
+      "warnings": [
+        {
+          "code": "I200",
+          "msg": "py-genlayer: a newer runner is available (1zr6nqk597d97kg0dyxg0shhrykx5v02zjgnyrajapy4wlqvfvwh). See https://github.com/genlayerlabs/genvm/releases for changes."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "deployment": {
+    "chainId": 61999,
+    "rpc": "https://studio.genlayer.com/api",
+    "sdk": "genlayer-js@2.2.0",
+    "address": "0x13B02ccfF28691Ae5573D683065c368Dc69d229F",
+    "transaction": "0x98bda81ed86dbce04868afb3fdfcbadcb72fd820305f538465873b7c1fed6944",
+    "sourceSha256": "c01f5d793ca7b8c645ae9bdf5161424f022305afa9cc5387fab3ea5efb50df6b",
+    "source": "contracts/pitdelta.py"
+  },
+  "sourceMatches": true,
+  "receipts": [
+    {
+      "hash": "0x98bda81ed86dbce04868afb3fdfcbadcb72fd820305f538465873b7c1fed6944",
+      "from_address": "0xCC2A704A93a8D8dA1011d8116128894fDf91e111",
+      "to_address": "0x13B02ccfF28691Ae5573D683065c368Dc69d229F",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-13T01:52:16.818916+00:00",
+      "consensus_data": {
+        "votes": {
+          "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+          "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+          "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+          "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+          "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "null"
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "null"
+            }
+          }
+        ]
+      },
+      "call": "{}",
+      "execution": "SUCCESS",
+      "equivalenceOutputs": []
+    },
+    {
+      "hash": "0xf2f85f28ec6ac604cbcba8ab236bc384d4c676340e25d59bee22549593d4b1dc",
+      "from_address": "0x8f18dbc3d5232d035d40C3F648CB094F2Bca5FDC",
+      "to_address": "0x13B02ccfF28691Ae5573D683065c368Dc69d229F",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-13T01:53:09.412787+00:00",
+      "consensus_data": {
+        "votes": {
+          "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+          "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+          "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+          "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+          "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "\"0x8f18dbc3d5232d035d40c3f648cb094f2bca5fdc/9165/20\""
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "\"0x8f18dbc3d5232d035d40c3f648cb094f2bca5fdc/9165/20\""
+            }
+          }
+        ]
+      },
+      "call": "{\"\":\"challenge\"\"args\":[9165,20,4,]}",
+      "execution": "SUCCESS",
+      "equivalenceOutputs": []
+    },
+    {
+      "hash": "0x4398c56748aed30275e77c96efa43add4d49524e9457656366509b7e0eb30441",
+      "from_address": "0x8f18dbc3d5232d035d40C3F648CB094F2Bca5FDC",
+      "to_address": "0x13B02ccfF28691Ae5573D683065c368Dc69d229F",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-13T01:53:47.482591+00:00",
+      "nonce": 1,
+      "consensus_data": {
+        "votes": {
+          "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+          "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+          "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+          "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+          "0xee46B9Dc4c860149B1d140840284e5374854e746": "disagree"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "\"MISSED\""
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "\"MISSED\""
+            }
+          }
+        ]
+      },
+      "call": "{\"\":\"resolve\"\"args\":[\"0x8f18dbc3d5232d035d40c3f648cb094f2bca5fdc/9165/20\",]}",
+      "execution": "SUCCESS",
+      "equivalenceOutputs": [
+        "0"
+      ]
+    },
+    {
+      "hash": "0x0adf9128be32164c425c4863c697482946bb38d52047341371bf71c4933f46b0",
+      "from_address": "0x6cfaF448f4a6a4accbFFA450203f47DAd123c377",
+      "to_address": "0x13B02ccfF28691Ae5573D683065c368Dc69d229F",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-13T01:54:29.233946+00:00",
+      "consensus_data": {
+        "votes": {
+          "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+          "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+          "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+          "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+          "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "\"0x6cfaf448f4a6a4accbffa450203f47dad123c377/9165/20\""
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "\"0x6cfaf448f4a6a4accbffa450203f47dad123c377/9165/20\""
+            }
+          }
+        ]
+      },
+      "call": "{\"\":\"challenge\"\"args\":[9165,20,81,]}",
+      "execution": "SUCCESS",
+      "equivalenceOutputs": []
+    },
+    {
+      "hash": "0x92e1583eea7dd9bd0a9f9c863d6c19fbc1bb363e5fbff03895ab2c2f0817db81",
+      "from_address": "0x6cfaF448f4a6a4accbFFA450203f47DAd123c377",
+      "to_address": "0x13B02ccfF28691Ae5573D683065c368Dc69d229F",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-13T01:55:03.145472+00:00",
+      "nonce": 1,
+      "consensus_data": {
+        "votes": {
+          "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+          "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+          "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+          "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+          "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "\"WON\""
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "\"WON\""
+            }
+          }
+        ]
+      },
+      "call": "{\"\":\"resolve\"\"args\":[\"0x6cfaf448f4a6a4accbffa450203f47dad123c377/9165/20\",]}",
+      "execution": "SUCCESS",
+      "equivalenceOutputs": [
+        "0"
+      ]
+    },
+    {
+      "hash": "0x720279e10e6f452cef5aaf2c307a744d4e8fa302ce7c87650201552254257442",
+      "from_address": "0xF417000065a4a69536A9Dd4e2e404F98a1A3d9e8",
+      "to_address": "0x13B02ccfF28691Ae5573D683065c368Dc69d229F",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_ERROR",
+      "created_at": "2026-12-13T01:55:09.532873+00:00",
+      "consensus_data": {
+        "votes": {
+          "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+          "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+          "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+          "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+          "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "ERROR",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "contract_error",
+              "payload": "exit_code 1"
+            }
+          },
+          {
+            "execution_result": "ERROR",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "contract_error",
+              "payload": "exit_code 1"
+            }
+          }
+        ]
+      },
+      "call": "{\"\":\"resolve\"\"args\":[\"0x8f18dbc3d5232d035d40c3f648cb094f2bca5fdc/9165/20\",]}",
+      "execution": "ERROR",
+      "error": "RESOLVED",
+      "equivalenceOutputs": []
+    },
+    {
+      "hash": "0xc33d97d03d27f9c0c39008c518276b2f27f75b59c0a4a9887ba6bebc22364fbf",
+      "from_address": "0x0ad2d39C5Ab75e5f7f7899ED760265Ea7CBA8606",
+      "to_address": "0x13B02ccfF28691Ae5573D683065c368Dc69d229F",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-13T01:58:35.498861+00:00",
+      "consensus_data": {
+        "votes": {
+          "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+          "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+          "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+          "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+          "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "\"0x0ad2d39c5ab75e5f7f7899ed760265ea7cba8606/9472/28\""
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "\"0x0ad2d39c5ab75e5f7f7899ed760265ea7cba8606/9472/28\""
+            }
+          }
+        ]
+      },
+      "call": "{\"\":\"challenge\"\"args\":[9472,28,24,]}",
+      "execution": "SUCCESS",
+      "equivalenceOutputs": []
+    },
+    {
+      "hash": "0xcbd71a8cc08a0a3cb8308a13d30dd63c970b416023ba3f9afe4d2604877a3594",
+      "from_address": "0x0ad2d39C5Ab75e5f7f7899ED760265Ea7CBA8606",
+      "to_address": "0x13B02ccfF28691Ae5573D683065c368Dc69d229F",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-13T01:59:13.037423+00:00",
+      "nonce": 1,
+      "consensus_data": {
+        "votes": {
+          "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+          "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+          "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+          "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+          "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "\"SHARED\""
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "\"SHARED\""
+            }
+          }
+        ]
+      },
+      "call": "{\"\":\"resolve\"\"args\":[\"0x0ad2d39c5ab75e5f7f7899ed760265ea7cba8606/9472/28\",]}",
+      "execution": "SUCCESS",
+      "equivalenceOutputs": [
+        "0"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "delta": 100,
+      "driver": 4,
+      "field": [
+        [
+          29300,
+          81
+        ],
+        [
+          29400,
+          4
+        ],
+        [
+          29400,
+          55
+        ],
+        [
+          29700,
+          31
+        ],
+        [
+          29900,
+          63
+        ],
+        [
+          30100,
+          23
+        ],
+        [
+          30600,
+          14
+        ],
+        [
+          30600,
+          24
+        ],
+        [
+          31400,
+          20
+        ],
+        [
+          31800,
+          10
+        ],
+        [
+          32300,
+          40
+        ],
+        [
+          32600,
+          44
+        ],
+        [
+          32800,
+          16
+        ],
+        [
+          35400,
+          27
+        ]
+      ],
+      "lap": 20,
+      "owner": "0x8f18dbc3d5232d035d40c3f648cb094f2bca5fdc",
+      "rank": 2,
+      "session": 9165,
+      "status": "MISSED",
+      "url": "https://api.openf1.org/v1/pit?session_key=9165"
+    },
+    {
+      "delta": 0,
+      "driver": 81,
+      "field": [
+        [
+          29300,
+          81
+        ],
+        [
+          29400,
+          4
+        ],
+        [
+          29400,
+          55
+        ],
+        [
+          29700,
+          31
+        ],
+        [
+          29900,
+          63
+        ],
+        [
+          30100,
+          23
+        ],
+        [
+          30600,
+          14
+        ],
+        [
+          30600,
+          24
+        ],
+        [
+          31400,
+          20
+        ],
+        [
+          31800,
+          10
+        ],
+        [
+          32300,
+          40
+        ],
+        [
+          32600,
+          44
+        ],
+        [
+          32800,
+          16
+        ],
+        [
+          35400,
+          27
+        ]
+      ],
+      "lap": 20,
+      "owner": "0x6cfaf448f4a6a4accbffa450203f47dad123c377",
+      "rank": 1,
+      "session": 9165,
+      "status": "WON",
+      "url": "https://api.openf1.org/v1/pit?session_key=9165"
+    },
+    {
+      "delta": 0,
+      "driver": 24,
+      "field": [
+        [
+          25000,
+          2
+        ],
+        [
+          25000,
+          24
+        ]
+      ],
+      "lap": 28,
+      "owner": "0x0ad2d39c5ab75e5f7f7899ed760265ea7cba8606",
+      "rank": 1,
+      "session": 9472,
+      "status": "SHARED",
+      "url": "https://api.openf1.org/v1/pit?session_key=9472"
+    }
+  ]
+}

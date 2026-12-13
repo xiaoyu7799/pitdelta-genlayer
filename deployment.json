@@ -1,0 +1,9 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sdk": "genlayer-js@2.2.0",
+  "address": "0x13B02ccfF28691Ae5573D683065c368Dc69d229F",
+  "transaction": "0x98bda81ed86dbce04868afb3fdfcbadcb72fd820305f538465873b7c1fed6944",
+  "sourceSha256": "c01f5d793ca7b8c645ae9bdf5161424f022305afa9cc5387fab3ea5efb50df6b",
+  "source": "contracts/pitdelta.py"
+}

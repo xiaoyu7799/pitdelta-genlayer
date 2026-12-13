@@ -1,0 +1,69 @@
+{
+  "network": {
+    "chainId": 61999,
+    "rpc": "https://studio.genlayer.com/api",
+    "sdk": "genlayer-js@2.2.0"
+  },
+  "startedAt": "2026-12-13T01:44:50.107Z",
+  "operations": {},
+  "snapshots": {},
+  "funding": [
+    {
+      "address": "0x64cABaCFC23E86B2F5985aed30CD753618027027",
+      "method": "sim_fundAccount",
+      "requestedWei": "1000000000000000000",
+      "beforeWei": "0",
+      "afterWei": "1000000000000000000",
+      "result": "0xc4d63d13e4c22a7b46b487be6f61e3fd892e70b26eb3fb37cd49b7fa91070207"
+    }
+  ],
+  "complete": false,
+  "actors": [
+    "0x64cABaCFC23E86B2F5985aed30CD753618027027"
+  ],
+  "deployment": {
+    "hash": "0x6e8b10922db7c530795daf84ec2e39de5334faad8775b30170c67712cb8ed1cd",
+    "receipt": {
+      "hash": "0x6e8b10922db7c530795daf84ec2e39de5334faad8775b30170c67712cb8ed1cd",
+      "from_address": "0x64cABaCFC23E86B2F5985aed30CD753618027027",
+      "to_address": "0x109b5eac27f205BCbFC2A4077b33953C15aBD133",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-13T01:44:51.069947+00:00",
+      "consensus_data": {
+        "votes": {
+          "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+          "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+          "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+          "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+          "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "null"
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "null"
+            }
+          }
+        ]
+      },
+      "call": "{}"
+    }
+  },
+  "sourceSha256": "fb3f56992c167b441a3453cbc286cb166e564463aeb9c59cef2bbd1118d6cbb3",
+  "sourcePath": "contracts/pitdelta.py",
+  "address": "0x109b5eac27f205BCbFC2A4077b33953C15aBD133"
+}
